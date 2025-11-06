@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقياس اضطراب الشخصية الحدّية (BPD)</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background-color: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 35px 0 25px;
+      background-color: #f9f9f9;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #222;
+      font-weight: 700;
+    }
+
+    header h2 {
+      margin: 6px 0;
+      font-size: 20px;
+      color: #444;
+      font-weight: 500;
+    }
+
+    header p {
+      margin: 4px 0;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .container {
+      width: 80%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fafafa;
+      border-radius: 16px;
+      padding: 30px 40px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    }
+
+    .form-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .form-control {
+      flex: 1 1 45%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    input, select, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      background-color: #fff;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #007bff;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background-color: #007bff;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>مقياس اضطراب الشخصية الحدية</h1>
+    <h2>Borderline Personality Disorder (BPD)</h2>
+    <p>النسخة الشاملة</p>
+    <p>وفق معايير DSM-5-TR</p>
+    <p>اختصاصى العلاج النفسى</p>
+    <p>أستاذ علم النفس المرضى</p>
+    <p><strong>د. أحمد حمزة</strong></p>
+    <p>2025</p>
+  </header>
+
+  <div class="container">
+    <form>
+      <div class="form-group">
+        <div class="form-control">
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" placeholder="أدخل الاسم الكامل">
+        </div>
+        <div class="form-control">
+          <label for="age">العمر</label>
+          <input type="number" id="age" placeholder="أدخل العمر">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="form-control">
+          <label for="gender">الجنس</label>
+          <select id="gender">
+            <option value="">اختر الجنس</option>
+            <option value="male">ذكر</option>
+            <option value="female">أنثى</option>
+          </select>
+        </div>
+        <div class="form-control">
+          <label for="birthdate">تاريخ الميلاد</label>
+          <input type="date" id="birthdate">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="form-control">
+          <label for="testDate">تاريخ الاختبار</label>
+          <input type="date" id="testDate">
+        </div>
+        <div class="form-control">
+          <label for="medicalHistory">التاريخ المرضي</label>
+          <textarea id="medicalHistory" placeholder="أدخل ملخص الحالة المرضية السابقة"></textarea>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="form-control" style="flex: 1 1 100%;">
+          <label for="notes">الملاحظات السلوكية</label>
+          <textarea id="notes" placeholder="أدخل الملاحظات السلوكية هنا..."></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="btn">بدء الاختبار</button>
+    </form>
+  </div>
+
+  <footer>
+    © جميع الحقوق محفوظة — د. أحمد حمزة 2025
+  </footer>
+
+</body>
+</html>
